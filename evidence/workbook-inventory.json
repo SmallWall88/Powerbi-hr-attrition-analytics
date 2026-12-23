@@ -1,0 +1,55 @@
+[
+  {
+    "source": "Lab4_Part2.pbix",
+    "pages": [
+      {
+        "name": "Total Employees",
+        "visual_count": 2
+      },
+      {
+        "name": "Employees Left",
+        "visual_count": 2
+      },
+      {
+        "name": "Percentage Left",
+        "visual_count": 2
+      },
+      {
+        "name": "Avg Age",
+        "visual_count": 2
+      },
+      {
+        "name": "Avg Monthly Salary",
+        "visual_count": 2
+      },
+      {
+        "name": "Average Tenure",
+        "visual_count": 2
+      },
+      {
+        "name": "Attrition by Gender",
+        "visual_count": 2
+      },
+      {
+        "name": "Attrition by Education Field",
+        "visual_count": 2
+      },
+      {
+        "name": "Attrition by Age Group",
+        "visual_count": 2
+      },
+      {
+        "name": "Attrition by Job Role",
+        "visual_count": 2
+      },
+      {
+        "name": "Breakdown by Years At Company",
+        "visual_count": 2
+      },
+      {
+        "name": "Breakdown by Salary Slab",
+        "visual_count": 3
+      }
+    ]
+  }
+]

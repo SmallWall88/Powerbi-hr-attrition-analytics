@@ -1,0 +1,12 @@
+{
+  "raw_rows": 1480,
+  "unique_employees": 1470,
+  "duplicate_id_rows": 10,
+  "raw_attrition_yes": 238,
+  "unique_attrition_yes": 237,
+  "employee_attrition_rate_pct": 16.1224,
+  "employee_status_counts": {
+    "No": 1233,
+    "Yes": 237
+  }
+}
